@@ -28,7 +28,6 @@ window.TEAM = {
     { name: "Ms. Neha Gupta",       role: "PhD Student",                  photo: "images/team/neha-gupta.jpg",       topic: "", LinkedIn: "linkedin.com/in/neha-gupta-pg11", link: "" },
     { name: "Ms. Ananya Ghosh",     role: "PhD Student",                  photo: "images/team/ananya-ghosh.jpg",     topic: "", LinkedIn: "https://www.linkedin.com/in/ananya-ghosh-686503211", link: "" },
     { name: "Mr. Swastik Sastri",   role: "PhD Student",                  photo: "images/team/swastik-sastri.jpg",   topic: "", LinkedIn: "linkedin.com/in/swastik-s-1b5679215", link: "" },
-    { name: "Dr. Deepshikha Dutta", role: "Project Research Fellow",      photo: "images/team/deepshikha-dutta.jpg", topic: "", LinkedIn: "linkedin.com/in/dr-deepshikha-dutta-00a1b024a", link: "" },
     { name: "Dr. Syeda Begum",      role: "Postdoctoral Fellow",          photo: "images/team/syeda-begum.jpg",      topic: "", LinkedIn: "linkedin.com/in/syeda-nurunnesa-a2751b1a5", link: "" },
     { name: "Mr. Yuvraj Nikam",     role: "Scientific Assistant",         photo: "images/team/yuvraj-nikam.jpg",     topic: "", LinkedIn: "", link: "" },
   ],
@@ -42,7 +41,7 @@ window.TEAM = {
     { name: "Ms. Bhavyadarshini Arun",  role: "Junior Research Fellow", years: "2025–2026", photo: "images/team/bhavyadharshini-arun.jpg", now: "", LinkedIn: "linkedin.com/in/bhavyadharshini-arun-709373249" },
     { name: "Ms. Nishtha Tripathi",     role: "Junior Research Fellow", years: "2025–2026", photo: "images/team/nishtha-tripathi.jpg",     now: "PhD Student, TMC-ACTREC", LinkedIn: "linkedin.com/in/nishtha-tripathi-58b980199" },
     { name: "Dr. Akash Maity",          role: "PhD Student",            years: "2021–2026", photo: "images/team/akash-maity.jpg",          now: "Postdoctoral Fellow (UMESciA), Universitätsmedizin Essen", LinkedIn: "linkedin.com/in/akash-maity-ph-d-93945b219" },
-    { name: "Dr. Deepshikha Dutta",     role: "PhD Student",            years: "2019–2026", photo: "images/team/deepshikha-dutta.jpg",     now: "Project Research Fellow, ACTREC", LinkedIn: "linkedin.com/in/dr-deepshikha-dutta-00a1b024a" },
+    { name: "Dr. Deepshikha Dutta",     role: "PhD Student",            years: "2019–2026", photo: "images/team/deepshikha-dutta.jpg",     now: "Virginia Tech, Cancer Research Centre, D.C.", LinkedIn: "linkedin.com/in/dr-deepshikha-dutta-00a1b024a" },
   ],
 
   /* Current interns and research trainees (shown as name chips) */
