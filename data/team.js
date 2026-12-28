@@ -41,7 +41,7 @@ window.TEAM = {
     { name: "Ms. Bhavyadarshini Arun",  role: "Junior Research Fellow", years: "2025–2026", photo: "images/team/bhavyadharshini-arun.jpg", now: "", LinkedIn: "linkedin.com/in/bhavyadharshini-arun-709373249" },
     { name: "Ms. Nishtha Tripathi",     role: "Junior Research Fellow", years: "2025–2026", photo: "images/team/nishtha-tripathi.jpg",     now: "PhD Student, TMC-ACTREC", LinkedIn: "linkedin.com/in/nishtha-tripathi-58b980199" },
     { name: "Dr. Akash Maity",          role: "PhD Student",            years: "2021–2026", photo: "images/team/akash-maity.jpg",          now: "Postdoctoral Fellow (UMESciA), Universitätsmedizin Essen", LinkedIn: "linkedin.com/in/akash-maity-ph-d-93945b219" },
-    { name: "Dr. Deepshikha Dutta",     role: "PhD Student",            years: "2019–2026", photo: "images/team/deepshikha-dutta.jpg",     now: "Virginia Tech, Cancer Research Centre, D.C.", LinkedIn: "linkedin.com/in/dr-deepshikha-dutta-00a1b024a" },
+    { name: "Dr. Deepshikha Dutta",     role: "PhD Student",            years: "2019–2026", photo: "images/team/deepshikha-dutta.jpg",     now: "Postdoctoral Fellow, VT-Cancer Research Centre, D.C.", LinkedIn: "linkedin.com/in/dr-deepshikha-dutta-00a1b024a" },
   ],
 
   /* Current interns and research trainees (shown as name chips) */
