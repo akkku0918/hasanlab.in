@@ -19,7 +19,7 @@ window.TEAM = {
   /* Principal Investigator (shown in its own section) */
   pi: {
     name: "Dr. Syed K. Hasan",
-    photo: "images/team/syed-hasan.jpg",
+    photo: "images/team/syed-hasan.jpeg",
   },
 
   /* Current lab members, shown in this order */
